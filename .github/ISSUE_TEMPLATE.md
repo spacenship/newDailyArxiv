@@ -1,5 +1,5 @@
 ---
-title: Latest 15 Papers - December 15, 2026
+title: Latest 15 Papers - December 16, 2026
 labels: documentation
 ---
 **Please check the [Github](https://github.com/Ed1sonChen/DailyArxiv) page for a better reading experience and more papers.**
@@ -45,6 +45,12 @@ labels: documentation
 ## VLA
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
+| **[Camera is All You Need: Teaching VLA Contact-rich Manipulation without Force Sensors](https://arxiv.org/abs/2612.24864v1)** | 2026-12-15 |  |
+| **[Smoke Before Fire: Sequential VLA Failure Detection for Timely Robot-Use Agent Intervention](https://arxiv.org/abs/2612.24820v1)** | 2026-12-15 | <details><summary>24 pa...</summary><p>24 pages, 12 figures, including appendices</p></details> |
+| **[Realtime-VLA TURBO: Unlocking Faster-than-Demonstration Execution Without Retraining](https://arxiv.org/abs/2612.24127v1)** | 2026-12-15 | <details><summary>9 pag...</summary><p>9 pages, 8 figures, 1 table. Technical report</p></details> |
+| **[STAR: Stratified Invariance and Action Refinement Empower Tiny Policies to Rival Billion-Parameter VLAs](https://arxiv.org/abs/2612.23995v1)** | 2026-12-15 | <details><summary>16 pa...</summary><p>16 pages, 10 figures, 7 tables. Project page: https://hnu-zlab.github.io/STAR/</p></details> |
+| **[SIFT-VLA: Attention-Map-Free Relevance-Diversity Pruning for FlashAttention-Compatible Vision-Language-Action Inference](https://arxiv.org/abs/2612.23894v1)** | 2026-12-15 | <details><summary>8 pag...</summary><p>8 pages, 2 figures, 5 tables</p></details> |
+| **[A Few Minutes of Robot Motion Make Location Words Usable for a VLA](https://arxiv.org/abs/2612.23524v1)** | 2026-12-15 | <details><summary>14 pa...</summary><p>14 pages, 7 figures, 9 tables</p></details> |
 | **[Don't Retrain, Re-Frame: Kinematic Re-Anchoring as a Geometric Interface for Spatial Generalization of Frozen VLAs](https://arxiv.org/abs/2612.22954v1)** | 2026-12-14 | <details><summary>30 pa...</summary><p>30 pages, 6 figures, 16 tables</p></details> |
 | **[CP-VLA: Coding Prior-Guided Visual Token Pruning for Efficient Vision-Language-Action Models](https://arxiv.org/abs/2612.22363v1)** | 2026-12-14 |  |
 | **[KA-VLA: A Kinematics-Aware Vision-Language-Action Model for Cross-Embodiment Transfer](https://arxiv.org/abs/2612.22208v1)** | 2026-12-14 |  |
@@ -54,48 +60,42 @@ labels: documentation
 | **[GET-VLA: Grounded Execution Tokens for Compact Vision-Language-Action Policies](https://arxiv.org/abs/2612.21757v1)** | 2026-12-14 | Preprint |
 | **[CAPE-VLA: Correntropy-Based Progressive Robust Learning for Continuous-Action VLA Models](https://arxiv.org/abs/2612.21666v1)** | 2026-12-14 |  |
 | **[Cross-Terrain VLA: Vision-Language-Action Learning for Coordinated Quadrupedal Mobile Manipulation across Terrains](https://arxiv.org/abs/2612.21441v1)** | 2026-12-14 | <details><summary>12 pa...</summary><p>12 pages, 8 figures, 6 tables</p></details> |
-| **[Beyond Force History: Coupled Force-Displacement Encoding and Active Probing for Contact-Rich VLAs](https://arxiv.org/abs/2612.21396v1)** | 2026-12-14 |  |
-| **[Which VLAs Learn a Grasp That Transfers to New Object Positions?](https://arxiv.org/abs/2612.21161v1)** | 2026-12-13 |  |
-| **[SemAct-VLA: Causal Mask-to-Action Tuning for Online Target Rebinding](https://arxiv.org/abs/2612.21044v1)** | 2026-12-13 | <details><summary>6 pag...</summary><p>6 pages, 4 figures, 2 tables</p></details> |
-| **[Learning Where to Look: Privileged Observation-Goal Distillation for Active VLA Manipulation](https://arxiv.org/abs/2612.19612v1)** | 2026-12-12 |  |
-| **[Robotic Reward-R1: RL-Based Reward Model Training for World-Model-Driven VLA Policy](https://arxiv.org/abs/2612.19314v1)** | 2026-12-11 | <details><summary>11 pa...</summary><p>11 pages, 5 figures, 5 tables. Model: https://huggingface.co/pkulium/RoboReward-R1</p></details> |
-| **[Residual Velocity Steering: Adapting Frozen Flow VLAs Beyond Demonstrations](https://arxiv.org/abs/2612.18383v1)** | 2026-12-11 | <details><summary>10 pa...</summary><p>10 pages, 4 figures, 5 tables</p></details> |
 
 ## World Model
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
-| **[SuperSafe: Safe Humanoid Whole-Body Control via Constrained Reinforcement Learning](https://arxiv.org/abs/2612.22962v1)** | 2026-12-14 |  |
-| **[Provenance Tracing for World Models: Was This Agent Trained in My World Model?](https://arxiv.org/abs/2612.22953v1)** | 2026-12-14 | <details><summary>Accep...</summary><p>Accepted at AAAI 2027</p></details> |
-| **[Just-in-Time Worlds: An Agentic World Model That Grows Where You Go](https://arxiv.org/abs/2612.22951v1)** | 2026-12-14 | <details><summary>Homep...</summary><p>Homepage: https://volcverse.github.io/JiT-World, Code: https://github.com/volcverse/JiT-World</p></details> |
-| **[Operator Language Model: a world model of PDEs with the precision of numerical solvers](https://arxiv.org/abs/2612.22806v1)** | 2026-12-14 |  |
-| **[Direct Text-Driven Humanoid Control as Motion Diffusion](https://arxiv.org/abs/2612.22772v1)** | 2026-12-14 | <details><summary>22 pa...</summary><p>22 pages, 11 figures, 7 tables. Project page: https://neu-3dvi.github.io/DIRECT/</p></details> |
-| **[ReWAM: A Unified Framework for Representation-Centric Analysis of World-Action Modeling](https://arxiv.org/abs/2612.22746v1)** | 2026-12-14 | Under Review |
-| **[4DCodeArena: Benchmarking Coding Agents for Executable 4D World Modeling](https://arxiv.org/abs/2612.22564v1)** | 2026-12-14 |  |
-| **[I-HWM: Identifiable Phase Space for Hamiltonian World Models](https://arxiv.org/abs/2612.22529v1)** | 2026-12-14 | <details><summary>14 pa...</summary><p>14 pages, 4 figures, The Forty-First AAAI Conference on Artificial Intelligence (AAAI 2027)</p></details> |
-| **[MRAS-WM: Test-Time Adaptation of Frozen World Models for Predictive Action Selection](https://arxiv.org/abs/2612.22378v1)** | 2026-12-14 | <details><summary>9 pag...</summary><p>9 pages, 7 figures, 3 tables. Project page: https://mras-wm.github.io/</p></details> |
-| **[Drift-JEPA: Drift-Aware Joint-Embedding Predictive World Models for Long-Horizon Visual Planning](https://arxiv.org/abs/2612.22331v1)** | 2026-12-14 | <details><summary>Accep...</summary><p>Accepted by 2027 AAAI</p></details> |
-| **[Planning from Imitation: Slow Features and On-Policy Data for JEPA World Models](https://arxiv.org/abs/2612.22322v1)** | 2026-12-14 | <details><summary>21 pa...</summary><p>21 pages, 12 figures, 20 tables. Code: https://github.com/rzh-98/planning-from-imitation</p></details> |
-| **[When Can Patient Models Support Virtual Control Arms? A World Model and a Clinical Language Model on 72 Oncology Trials](https://arxiv.org/abs/2612.22219v1)** | 2026-12-14 | <details><summary>Accep...</summary><p>Accepted at the AAAI-27 Workshop on Medical World Models (MedWM)</p></details> |
-| **[A World-modelling Account of Long-term Theory of Mind in Humans and Machines](https://arxiv.org/abs/2612.22006v1)** | 2026-12-14 |  |
-| **[Physics-Aware World Model and Grouped MPPI Control for Product Firing Quality in a Roller Kiln Physics Twin](https://arxiv.org/abs/2612.21472v1)** | 2026-12-14 |  |
-| **[WorldEdit: Agents Edit the Weights, a Differentiable World Model Checks and Refines Them](https://arxiv.org/abs/2612.21440v1)** | 2026-12-14 | <details><summary>49 pa...</summary><p>49 pages. Jia Luo and Jiaqi Bai contributed equally. All experiments in simulation (MuJoCo)</p></details> |
+| **[Tour the World Using Internet Photos](https://arxiv.org/abs/2612.25140v1)** | 2026-12-15 | <details><summary>Proje...</summary><p>Project page: https://tour-the-world.net/</p></details> |
+| **[BADAS-3-Edge: A Driving World Model That Runs on the Dashcam](https://arxiv.org/abs/2612.25011v1)** | 2026-12-15 |  |
+| **[HWM-0 Technical Report: Scaling Robot Learning through Unified World Modeling](https://arxiv.org/abs/2612.24933v1)** | 2026-12-15 | 51 pages, 14 figures |
+| **[Resolving Rotational Ambiguity in JEPA World Models with Anisotropic Predictors](https://arxiv.org/abs/2612.24874v1)** | 2026-12-15 |  |
+| **[Anneal: Hand Pose, Camera Trajectory, and Action Language from a Single World Model for Egocentric Video](https://arxiv.org/abs/2612.24835v1)** | 2026-12-15 | <details><summary>25 pa...</summary><p>25 pages, 8 figures, 7 tables. Technical report. Project page: https://anneal.dex-gem.com</p></details> |
+| **[Learning Motion Priors for Robust Human-Like Path-Conditioned Humanoid Whole-Body Control](https://arxiv.org/abs/2612.24638v1)** | 2026-12-15 |  |
+| **[World Models for Visual Fusion: Persistent Scene Estimation under Sensor Degradation](https://arxiv.org/abs/2612.24587v1)** | 2026-12-15 | <details><summary>22 pa...</summary><p>22 pages, 11 figures. Project page: https://ixilai.github.io/OmniSpec-World</p></details> |
+| **[Film World Model: Films as Observations of Executable Worlds](https://arxiv.org/abs/2612.24488v1)** | 2026-12-15 | <details><summary>Proje...</summary><p>Project Page: https://filmworldmodel.github.io</p></details> |
+| **[CoFa-Plan: Compact Factorized World Models for Generative Visual Planning](https://arxiv.org/abs/2612.24422v1)** | 2026-12-15 |  |
+| **[Orderbench: A Unified Benchmark for Temporal and Causal Reasoning Across Multimodal, World-Model, and Embodied AI Systems](https://arxiv.org/abs/2612.24283v1)** | 2026-12-15 |  |
+| **[Action as anchor: Constructing global structure through closed loops from the inside-out](https://arxiv.org/abs/2612.24276v1)** | 2026-12-15 |  |
+| **[Dream Exploitation in World-Model Controllers: A Controlled Study of Recurrent and Continuous-Time Memories on CarRacing](https://arxiv.org/abs/2612.24269v1)** | 2026-12-15 | <details><summary>8 pag...</summary><p>8 pages, 3 figures, 10 tables. Code: https://github.com/arpittkhandelwal/time-warped-dreams</p></details> |
+| **[Cosmos-Latent-Policy: Video Foundation Model is Action Policy Learner in Latent Space](https://arxiv.org/abs/2612.23913v1)** | 2026-12-15 | <details><summary>Proje...</summary><p>Project page: https://zyshan0929.github.io/Cosmos-Latent-Policy/</p></details> |
+| **[A trainable world-model environment platform for embodied animal simulation](https://arxiv.org/abs/2612.23869v1)** | 2026-12-15 |  |
+| **[Worlds Teach, Actions Execute: Decoupled World-to-Action Distillation for Robot Manipulation](https://arxiv.org/abs/2612.23828v1)** | 2026-12-15 |  |
 
 ## horizon
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
+| **[WeaveVLA: Should Long-Horizon Robot Policies Keep Their Weights Fixed?](https://arxiv.org/abs/2612.24678v1)** | 2026-12-15 |  |
+| **[CHIMERA: Compact Hybrid Intelligence for Precise Long-Horizon Robotic Assembly](https://arxiv.org/abs/2612.24612v1)** | 2026-12-15 |  |
+| **[When to Observe Again: Adaptive Execution Horizons for World Action Models](https://arxiv.org/abs/2612.24268v1)** | 2026-12-15 | <details><summary>21 pa...</summary><p>21 pages, including supplementary material</p></details> |
+| **[DESPINA: Synthesis of High-Fidelity Planetary Horizon Reconstructions Using DEM-Guided Diffusion](https://arxiv.org/abs/2612.24010v1)** | 2026-12-15 | <details><summary>10 pa...</summary><p>10 pages. Published in the ISPRS Annals of the Photogrammetry, Remote Sensing and Spatial Information Sciences (ISPRS Congress 2026)</p></details> |
+| **[Hinge: Learning Efficient Long-Horizon Software Agents from Compaction Boundaries](https://arxiv.org/abs/2612.23859v1)** | 2026-12-15 |  |
+| **[SWE-sweep-GUI: Long-Horizon GUI Software Testing for Coding Agents](https://arxiv.org/abs/2612.23840v1)** | 2026-12-15 |  |
+| **[Horizon-Adaptive Residual Learning for Multi-Horizon Phycocyanin Forecasting](https://arxiv.org/abs/2612.23418v1)** | 2026-12-14 | <details><summary>7 pag...</summary><p>7 pages, 4 figures, IEEE SSCI conference</p></details> |
+| **[A Benchmark for Long-Horizon Reasoning with Dispute Resolution](https://arxiv.org/abs/2612.23283v1)** | 2026-12-14 | <details><summary>Accep...</summary><p>Accepted to AI4Law @ ICML 2026, PMLR 356</p></details> |
+| **[CoCo-Alpha: Continual Co-Evolving Long-Horizon Agentic On-Policy Self-Distillation for Alpha Mining](https://arxiv.org/abs/2612.23219v1)** | 2026-12-14 |  |
 | **[KV-Cheese: Proactive Learned KV Eviction for Long-Horizon Agents](https://arxiv.org/abs/2612.22802v1)** | 2026-12-14 |  |
 | **[LinkAgent 1.0: Bridging Continuous Human-Robot Interaction and Long-Horizon Embodied Task Execution](https://arxiv.org/abs/2612.22771v1)** | 2026-12-14 | <details><summary>AGIBO...</summary><p>AGIBOT Technical Report, 22 pages, 11 figures</p></details> |
 | **[Closing the Horizon Gaps in Sample-Efficient Offline Reinforcement Learning with Function Approximation](https://arxiv.org/abs/2612.22753v1)** | 2026-12-14 |  |
 | **[VideoLedger: Index-and-Revisit Memory for Long-Horizon Video Stream Understanding](https://arxiv.org/abs/2612.22519v1)** | 2026-12-14 |  |
 | **[EarthArena: Benchmarking Agents on Real-world, Long-Horizon Scientific Tasks in Earth Observation](https://arxiv.org/abs/2612.22462v1)** | 2026-12-14 | <details><summary>28 pa...</summary><p>28 pages, including supplementary material</p></details> |
 | **[Drift-JEPA: Drift-Aware Joint-Embedding Predictive World Models for Long-Horizon Visual Planning](https://arxiv.org/abs/2612.22331v1)** | 2026-12-14 | <details><summary>Accep...</summary><p>Accepted by 2027 AAAI</p></details> |
-| **[Endless-Harness: Parallel Context Management and On-Demand Skill Routing for Long-Horizon Agents](https://arxiv.org/abs/2612.22220v1)** | 2026-12-14 |  |
-| **[Horizon-free tabular reinforcement learning is harder than contextual bandits](https://arxiv.org/abs/2612.21737v1)** | 2026-12-14 | <details><summary>21 pa...</summary><p>21 pages, 1 figure, 1 table</p></details> |
-| **[When to Make, Take, or Wait: A Level 3 Research Design for Fixed-Income Market Making and Short-Horizon Risk Taking](https://arxiv.org/abs/2612.21155v1)** | 2026-12-13 |  |
-| **[One Set, Every Step: Horizon-Resolved Token Pruning for Vision-Language-Action Models](https://arxiv.org/abs/2612.21026v1)** | 2026-12-13 |  |
-| **[Keep Feeding: Accelerating AI Agents via Rolling-Horizon Action Speculation](https://arxiv.org/abs/2612.20946v1)** | 2026-12-13 | <details><summary>This ...</summary><p>This paper has been accepted to AAAI 2027 (acceptance rate: 13.2%)</p></details> |
-| **[Nav2Manip: Bridging Long-Horizon Navigation and Physical Manipulation with a Unified Model](https://arxiv.org/abs/2612.20732v1)** | 2026-12-13 |  |
-| **[WorkMem: Evolving Workspace Memory for Long-Horizon Agents](https://arxiv.org/abs/2612.20547v1)** | 2026-12-13 |  |
-| **[Planning Far by Imagining Near: Long-Horizon Control with Short-Horizon World Models](https://arxiv.org/abs/2612.20149v1)** | 2026-12-12 |  |
-| **[Yimao: Goal-Centered Agents for Long-Horizon Tasks in Open Environments](https://arxiv.org/abs/2612.19732v1)** | 2026-12-12 | <details><summary>11 pa...</summary><p>11 pages, 6 figures, 5 tables</p></details> |
 
