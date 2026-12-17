@@ -21,7 +21,8 @@ with open("README.md", "r") as f:
         if "Last update:" in line: break
     last_update_date = line.split(": ")[1].strip()
     if last_update_date == current_date:
-        sys.exit("Already updated today!")
+        print("Already updated today!")
+        sys.exit(0) # not an error: the job just ran twice in one day
 
 keywords = ["Drug", "Protein", "VLA", "World Model", "horizon"] # TODO add more keywords
 
